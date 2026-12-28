@@ -1,0 +1,45 @@
+name: Release
+on: [push, workflow_dispatch]
+permissions:
+  contents: write
+jobs:
+  mac:
+    runs-on: macos-14
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          cd mac
+          APP="$PWD/Glowline beta.app" bash build.sh
+          mkdir dmg
+          mv "Glowline beta.app" dmg/
+          ln -s /Applications dmg/Applications
+          hdiutil create -volname "Glowline beta" -srcfolder dmg -ov -format UDZO ../Glowline-beta-mac.dmg
+      - uses: actions/upload-artifact@v4
+        with:
+          name: mac
+          path: Glowline-beta-mac.dmg
+  win:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - working-directory: win
+        run: |
+          pip install pywebview winrt-runtime winrt-Windows.Foundation winrt-Windows.Media.Control pyinstaller
+          python -m PyInstaller --noconsole --onefile --name Glowline-beta-windows --icon glowline.ico --collect-all winrt glowline.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: win
+          path: win/dist/Glowline-beta-windows.exe
+  release:
+    needs: [mac, win]
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          merge-multiple: true
+      - env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh release create "beta-${{ github.run_number }}" *.dmg *.exe -R "${{ github.repository }}" --title "Glowline beta" --notes "Beta version, still being tested."
