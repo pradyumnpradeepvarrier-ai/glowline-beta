@@ -4,7 +4,6 @@ on:
   push:
     paths:
       - "glowline-source.zip"
-      - ".github/workflows/release.yml"
   workflow_dispatch:
 
 permissions:
@@ -15,12 +14,10 @@ jobs:
     runs-on: macos-14
     steps:
       - uses: actions/checkout@v4
-
       - name: Extract source
         run: |
           unzip -q glowline-source.zip -d source
           test -f "source/mac/build.sh"
-
       - name: Build universal macOS app and DMG
         run: |
           cd source/mac
@@ -34,7 +31,6 @@ jobs:
             -ov \
             -format UDZO \
             ../../Glowline-beta-mac.dmg
-
       - uses: actions/upload-artifact@v4
         with:
           name: mac
@@ -44,24 +40,20 @@ jobs:
     runs-on: windows-latest
     steps:
       - uses: actions/checkout@v4
-
       - name: Extract source
         shell: pwsh
         run: |
           Expand-Archive -LiteralPath glowline-source.zip -DestinationPath source
           if (!(Test-Path "source/win/glowline.py")) { throw "Windows source not found in ZIP" }
-
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-
       - name: Build Windows application
         working-directory: source/win
         run: |
           python -m pip install --upgrade pip
           pip install pywebview winrt-runtime winrt-Windows.Foundation winrt-Windows.Media.Control pyinstaller
           python -m PyInstaller --noconsole --onefile --name Glowline-beta-windows --icon glowline.ico --collect-all winrt glowline.py
-
       - uses: actions/upload-artifact@v4
         with:
           name: win
@@ -74,7 +66,6 @@ jobs:
       - uses: actions/download-artifact@v4
         with:
           merge-multiple: true
-
       - name: Publish GitHub Release
         env:
           GH_TOKEN: ${{ github.token }}
