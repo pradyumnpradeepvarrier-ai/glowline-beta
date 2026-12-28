@@ -35,6 +35,7 @@ jobs:
           path: win/dist/Glowline-beta-windows.exe
   release:
     needs: [mac, win]
+    if: ${{ !cancelled() && needs.win.result == 'success' }}
     runs-on: ubuntu-latest
     steps:
       - uses: actions/download-artifact@v4
@@ -42,4 +43,6 @@ jobs:
           merge-multiple: true
       - env:
           GH_TOKEN: ${{ github.token }}
-        run: gh release create "beta-${{ github.run_number }}" *.dmg *.exe -R "${{ github.repository }}" --title "Glowline beta" --notes "Beta version, still being tested."
+        run: |
+          shopt -s nullglob
+          gh release create "beta-${{ github.run_number }}" *.dmg *.exe -R "${{ github.repository }}" --title "Glowline beta" --notes "Beta version, still being tested."
