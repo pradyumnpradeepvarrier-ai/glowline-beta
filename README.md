@@ -2,7 +2,7 @@
 
 ### Your music, with lyrics that glow.
 
-Glowline displays synchronised lyrics alongside album artwork for the music you're playing.
+Glowline displays synchronised lyrics alongside album artwork for the music you're playing. It's currently a simplified version, with many more features undergoing testing for quality, so stay tuned and updated.
 
 **Free · Beta**
 
