@@ -14,7 +14,7 @@ Glowline displays synchronised lyrics alongside album artwork for the music you'
 
 ## Downloads
 
-Download the latest beta from the .exe or the .dmg files above, they're automatically updated when a new version comes out.
+Download the latest beta from the .exe or the .dmg files at [Releases](https://github.com/pradyumnpradeepvarrier-ai/glowline-beta/releases/tag/beta-4). They're updated automatically when a new version comes out.
 
 - **Mac:** `Glowline-beta-mac.dmg` — open the disk image and drag Glowline into Applications.
 - **Windows:** `Glowline-beta-windows.exe` — download and run the application.
