@@ -2,9 +2,33 @@
 
 ### Your music, with lyrics that glow.
 
-Glowline displays synchronised lyrics alongside album artwork for the music you're playing. It's currently a simplified version, with many more features undergoing testing for quality, so stay tuned and updated.
+Glowline displays synchronised lyrics alongside album artwork for the music you're playing. It's currently a beta, with more features on the way.
 
 **Free · Beta**
+
+---
+
+## ⬇️ Download Glowline
+
+### Mac — **[⬇️ Click here to download for Mac (.dmg)](https://github.com/pradyumnpradeepvarrier-ai/glowline-beta/releases/latest/download/Glowline-beta-mac.dmg)**
+
+1. Open the downloaded `Glowline-beta-mac.dmg` file.
+2. Drag **Glowline beta** into your **Applications** folder.
+3. **The first time you open it:** right-click the app and choose **Open** (macOS shows a security warning because this is an unsigned beta). If macOS still blocks it, go to **System Settings → Privacy & Security** and click **Open Anyway**.
+
+- **Requires:** macOS 13 or later (works on both Apple Silicon and Intel Macs).
+- **Music apps:** Spotify or Apple Music on Mac.
+
+### Windows — **[⬇️ Click here to download for Windows (.exe)](https://github.com/pradyumnpradeepvarrier-ai/glowline-beta/releases/latest/download/Glowline-beta-windows.exe)**
+
+1. Download and run `Glowline-beta-windows.exe`.
+2. If Windows SmartScreen appears, click **More info → Run anyway**.
+
+- **Requires:** Windows 10 or 11.
+
+Both files are always listed together on the **[Latest release page](https://github.com/pradyumnpradeepvarrier-ai/glowline-beta/releases/latest)**.
+
+---
 
 ## Features
 
@@ -12,24 +36,11 @@ Glowline displays synchronised lyrics alongside album artwork for the music you'
 - **Windows:** Poster, Karaoke and Chat modes with full-screen support.
 - **Lyrics:** Powered by [LRCLIB](https://lrclib.net/). Some songs may not have synced lyrics.
 
-## Downloads
-
-Download the latest beta from the .dmg file above(for Mac), or the .exe file on [Releases](https://github.com/pradyumnpradeepvarrier-ai/glowline-beta/releases/tag/beta-7)(for Windows).They're updated automatically when a new version comes out.
-
-- **Mac:** `Glowline-beta-mac.dmg` — open the disk image and drag Glowline into Applications.
-- **Windows:** `Glowline-beta-windows.exe` — download and run the application.
-
-## Requirements
-
-- macOS 13 or later
-- Windows 10 or 11
-- Spotify or Apple Music on macOS
-
 ## Beta notice
 
 Glowline is still being tested. You may encounter bugs, syncing issues or unsupported songs. If something breaks, [report an issue](https://github.com/pradyumnpradeepvarrier-ai/glowline-beta/issues).
 
-**Note:** These beta builds may show operating-system security warnings because they are not signed/notarised for public distribution.
+**Note:** These beta builds are not signed/notarised for public distribution, so macOS or Windows may show a security warning the first time you open them.
 
 ---
 
