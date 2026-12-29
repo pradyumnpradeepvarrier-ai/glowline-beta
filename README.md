@@ -16,7 +16,7 @@ Glowline displays synchronised lyrics alongside album artwork for the music you'
 2. Drag **Glowline beta** into your **Applications** folder.
 3. **The first time you open it:** right-click the app and choose **Open** (macOS shows a security warning because this is an unsigned beta). If macOS still blocks it, go to **System Settings → Privacy & Security** and click **Open Anyway**.
 
-- **Requires:** macOS 13 or later (works on both Apple Silicon and Intel Macs).
+- **Requires:** macOS 13 or later (built for Apple Silicon: M1, M2, M3 or M4 Macs).
 - **Music apps:** Spotify or Apple Music on Mac.
 
 ### Windows — **[⬇️ Click here to download for Windows (.exe)](https://github.com/pradyumnpradeepvarrier-ai/glowline-beta/releases/latest/download/Glowline-beta-windows.exe)**
