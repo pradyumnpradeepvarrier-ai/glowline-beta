@@ -24,7 +24,10 @@ Glowline displays synchronised lyrics alongside album artwork for the music you'
 1. Download and run `Glowline-beta-windows.exe`.
 2. If Windows SmartScreen appears, click **More info → Run anyway**.
 
-- **Requires:** Windows 10 or 11.
+- **Requires:** Windows 10 or 11 (64-bit).
+- **Now playing:** reads your current track from Windows media controls (Spotify, browsers and other media apps). Play/pause and skip work from Glowline too.
+- **What's inside:** 15 lyric styles, 13 backdrops, full-screen, screensaver, desktop overlay and live wallpaper.
+- **Private by design:** never uses your microphone, and never records audio or your screen.
 
 Both files are always listed together on the **[Latest release page](https://github.com/pradyumnpradeepvarrier-ai/glowline-beta/releases/latest)**.
 
@@ -33,7 +36,7 @@ Both files are always listed together on the **[Latest release page](https://git
 ## Features
 
 - **macOS:** 8 lyric styles, including Karaoke, Poster, Chat and Cards, plus full-screen, screensaver, live wallpaper and lock-screen experiences.
-- **Windows:** Poster, Karaoke and Chat modes with full-screen support.
+- **Windows:** 15 lyric styles and 13 backdrops, plus full-screen, screensaver, desktop overlay and live wallpaper. The screensaver only starts while music is playing — browser videos never trigger it.
 - **Lyrics:** Powered by [LRCLIB](https://lrclib.net/). Some songs may not have synced lyrics.
 
 ## Beta notice
