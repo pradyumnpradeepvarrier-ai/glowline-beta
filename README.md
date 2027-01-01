@@ -4,7 +4,9 @@
 
 Glowline displays synchronised lyrics alongside album artwork for the music you're playing. It's currently a beta, with more features on the way.
 
-**Free · Beta**
+**Free · Open source · Beta**
+
+Glowline is made to make music more immersive and accessible. I want everyone to be able to enjoy it, share it, learn from it and build on it.
 
 ---
 
@@ -39,6 +41,12 @@ Both files are always listed together on the **[Latest release page](https://git
 - **Windows:** 15 lyric styles and 13 backdrops, plus full-screen, screensaver, desktop overlay and live wallpaper. The screensaver only starts while music is playing — browser videos never trigger it.
 - **Lyrics:** Powered by [LRCLIB](https://lrclib.net/). Some songs may not have synced lyrics.
 
+## Open source
+
+Glowline is free and open source under the **[MIT License](LICENSE)**. You can use it, copy it, modify it, share it and redistribute it, including commercially, as long as the required copyright and licence notices are retained.
+
+Contributions, ideas and bug reports are welcome: [open an issue](https://github.com/pradyumnpradeepvarrier-ai/glowline-beta/issues).
+
 ## Beta notice
 
 Glowline is still being tested. You may encounter bugs, syncing issues or unsupported songs. If something breaks, [report an issue](https://github.com/pradyumnpradeepvarrier-ai/glowline-beta/issues).
@@ -47,4 +55,4 @@ Glowline is still being tested. You may encounter bugs, syncing issues or unsupp
 
 ---
 
-**Made with music in mind.**
+**Made with music in mind. Made for everyone.**
